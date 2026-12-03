@@ -4,6 +4,45 @@ My Claude Code skills (218), grouped by what they do.
 
 Real folders live in `skills/<category>/<name>/`. `.claude/skills/<name>` holds a symlink to each one, so sessions with this repo attached load them all. See CLAUDE.md for how new skills get added.
 
+## How to use these skills
+
+Start a session with your project repo **and** `claude-skills` selected, then use one of the prompts below.
+
+When `claude-skills` sits next to another repo, its skills only load for files inside `claude-skills`. That's why the prompts run `./install.sh` first: it copies every skill into `~/.claude/skills/` so the skills also work on your project. If `claude-skills` is the only repo in the session, skip the install step and just say "use my skills from the repo".
+
+**General prompt** (Claude picks the skills itself):
+
+```
+Before starting, run ./install.sh in the claude-skills repo so all my skills are available.
+Then read claude-skills/README.md, pick the skills that fit this task, tell me which ones
+you chose and why in one line each, and use them.
+
+Task: <describe what you want>
+```
+
+**When you know the category:**
+
+```
+Install my skills from the claude-skills repo (./install.sh). For this task, use the skills
+in skills/design-ui/ and skills/animation-video/ — pick the 2–3 that fit best.
+
+Task: redesign the landing page in this repo with a scroll-driven hero animation.
+```
+
+**When you know the exact skills:**
+
+```
+Run ./install.sh from claude-skills, then use the impeccable, gsap and web-seo skills to
+build a landing page for my bakery in this repo.
+```
+
+**For new skills:**
+
+```
+Here's a new skill (attached zip / link). Install it, file it in the right category in the
+claude-skills repo following its CLAUDE.md, and push.
+```
+
 ## Categories
 
 - [Design & UI](#design--ui) (19)
