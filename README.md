@@ -1,6 +1,6 @@
 # claude-skills
 
-My Claude Code skills (218), grouped by what they do.
+My Claude Code skills (219), grouped by what they do.
 
 Real folders live in `skills/<category>/<name>/`. `.claude/skills/<name>` holds a symlink to each one, so sessions with this repo attached load them all. See CLAUDE.md for how new skills get added.
 
@@ -46,7 +46,7 @@ claude-skills repo following its CLAUDE.md, and push.
 ## Categories
 
 - [Design & UI](#design--ui) (19)
-- [Figma](#figma) (23)
+- [Figma](#figma) (24)
 - [3D (Three.js)](#3d-threejs) (14)
 - [Animation, Video & Media Editors](#animation-video--media-editors) (22)
 - [Vercel Platform](#vercel-platform) (41)
@@ -92,6 +92,7 @@ claude-skills repo following its CLAUDE.md, and push.
 
 | Skill | What it does |
 |---|---|
+| `brand-identity-kit` | Build a complete, client-ready brand identity system in Figma from an approved logo, then export every deliverable into numbered Google Drive folders. Covers the logo kit… |
 | `figma-3d-transforms` | Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotation cannot express. Use whenever a request reaches into… |
 | `figma-code-connect` | Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping,… |
 | `figma-code-workflows` | Import or upload local HTML or project files into Figma, choose editable Design frames, runnable Code Layers or standalone Code (also known as Make), and repair imported… |
