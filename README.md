@@ -1,6 +1,6 @@
 # claude-skills
 
-My Claude Code skills (219), grouped by what they do.
+My Claude Code skills (225), grouped by what they do.
 
 Real folders live in `skills/<category>/<name>/`. `.claude/skills/<name>` holds a symlink to each one, so sessions with this repo attached load them all. See CLAUDE.md for how new skills get added.
 
@@ -45,10 +45,10 @@ claude-skills repo following its CLAUDE.md, and push.
 
 ## Categories
 
-- [Design & UI](#design--ui) (19)
+- [Design & UI](#design--ui) (21)
 - [Figma](#figma) (24)
-- [3D (Three.js)](#3d-threejs) (14)
-- [Animation, Video & Media Editors](#animation-video--media-editors) (22)
+- [3D (Three.js)](#3d-threejs) (16)
+- [Animation, Video & Media Editors](#animation-video--media-editors) (23)
 - [Vercel Platform](#vercel-platform) (41)
 - [Vercel Plugin Maintenance](#vercel-plugin-maintenance) (6)
 - [Development Workflow & Planning](#development-workflow--planning) (23)
@@ -57,7 +57,7 @@ claude-skills repo following its CLAUDE.md, and push.
 - [Research & Data](#research--data) (9)
 - [Writing, Copy & Marketing](#writing-copy--marketing) (12)
 - [Thinking, Ideation & Handoffs](#thinking-ideation--handoffs) (11)
-- [Documents & Office Files](#documents--office-files) (7)
+- [Documents & Office Files](#documents--office-files) (8)
 - [Personal & Skill Authoring](#personal--skill-authoring) (5)
 
 ## Design & UI
@@ -72,6 +72,7 @@ claude-skills repo following its CLAUDE.md, and push.
 | `better-interface` | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, colour, UI polish and motion and returns one ranked report; also routes to focused… |
 | `brand-landingpage` | Brand-first landing page designer: runs a brand-identity interview (colours, type, shape language), then generates and iterates a landing page via Google Stitch with deployable… |
 | `checklist-design` | Design review grounded in Checklist Design's 100+ checklists: audit (item by item: present, partial, missing) or critique (quick peer feedback). Use when someone shares a… |
+| `craftwork-design` | Design and build interfaces and pages that don't look AI-generated, using real resources from Craftwork (craftwork.design): design read, taste rules, banned AI tells… |
 | `design-critique` | Get structured design feedback on usability, hierarchy, and consistency. Trigger with "review this design", "critique this mockup", "what do you think of this screen?", or when… |
 | `design-from-reference-image` | Use when the user gives a reference picture or screenshot to design from. Recreate it exactly, nothing added or removed; only the text content and brand tokens change. |
 | `design-handoff` | Generate developer handoff specs from a design. Use when a design is ready for engineering and needs a spec sheet covering layout, design tokens, component props, interaction… |
@@ -81,6 +82,7 @@ claude-skills repo following its CLAUDE.md, and push.
 | `frontend-ui-engineering` | Builds production-quality, accessible, responsive user-facing UIs: interfaces, pages, components, layouts, WCAG accessibility and state, so the output looks production-grade… |
 | `hallmark` | Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an… |
 | `impeccable` | Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system… |
+| `refactoring-ui` | Audit and fix visual hierarchy, spacing, color, and depth in web UIs. Use when the user mentions "my UI looks off" (or amateur/unprofessional), "fix the design"… |
 | `shadcn` | Official shadcn skill: add, search, fix, debug, style and compose shadcn/ui components and projects, including chat interfaces, registries, presets and any project with a… |
 | `tailwind-design-system` | Build scalable design systems with Tailwind CSS v4, design tokens, component libraries and responsive patterns. Use when creating component libraries, implementing design… |
 | `ui-ux-pro-max` | UI/UX design intelligence for web, mobile and desktop: use when designing, building, reviewing or fixing pages, components, design systems, accessibility, interaction, layout,… |
@@ -123,6 +125,8 @@ claude-skills repo following its CLAUDE.md, and push.
 
 | Skill | What it does |
 |---|---|
+| `build-threejs-scroll-worlds` | Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materials, objects, DOM story, and… |
+| `shader-dev` | Comprehensive GLSL shader techniques for creating stunning visual effects — ray marching, SDF modeling, fluid simulation, particle systems, procedural generation… |
 | `threejs` | Three.js for 3D on the web: scenes, cameras, geometry, materials, lighting, textures, glTF loading, animation, interaction and raycasting, shaders, post-processing, React Three… |
 | `threejs-animation` | Three.js keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or WebGPU and TSL. Use when animating objects, playing glTF animations,… |
 | `threejs-asset-pipeline` | Shrink glTF assets for Three.js with gltf-transform: inspect, validate and optimise, Draco, meshopt and quantisation, KTX2, WebP and AVIF textures, matching loader setup, and… |
@@ -149,6 +153,7 @@ claude-skills repo following its CLAUDE.md, and push.
 | `imgly-cesdk` | Build a custom photo, video or design editor with the IMG.LY CreativeEditor SDK (CE.SDK): Canva-like editors, templates, print and merch customisers, social posts, crop,… |
 | `imgly-docs` | Look up IMG.LY SDK (CE.SDK) docs: guides, API signatures, config options, setup and licensing for Web, Swift, Android, Flutter and React Native. Use for how-do-I or exact-API… |
 | `imgly-explain` | Explain how the IMG.LY SDK (CE.SDK) works: scenes, blocks, pages, fills, effects, timeline, rendering, export, asset sources and plugins. Use for how-does-X-work or why… |
+| `motion-design` | Applies motion design principles to create emotionally-driven, technically sound animations and transitions. Provides timing, easing, choreography, and Disney animation… |
 | `remotion` | Make videos with code using Remotion (React): create a new video or project, animate content and effects, captions, map animations, reusable Elements, media handling, preview… |
 | `remotion-best-practices` | Router for all Remotion skills: start here for any Remotion (React video) task to load the right reference for creating, markup, captions, maps, Elements, media, Studio,… |
 | `remotion-captions` | Remotion: transcribe audio and display or animate captions and subtitles in a Remotion video. |
@@ -360,6 +365,7 @@ claude-skills repo following its CLAUDE.md, and push.
 | `diagram-design` | Create branded diagrams and charts: architecture, flowcharts, sequence, state machines, ER models, timelines, swimlanes, org charts, journey maps, Venn, pyramids, funnels,… |
 | `docs` | docs (editable docs people share and comment on; the default for any document, named as a doc or not: a document, report, proposal, resume, cover letter, letter, contract,… |
 | `docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of Microsoft Word… |
+| `frontend-slides` | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX… |
 | `google-workspace` | Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to… |
 | `pdf` | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one,… |
 | `pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations as… |
